@@ -1,0 +1,243 @@
+{
+  "identity": {
+    "name": "Garv Pahwa",
+    "initials": "GP",
+    "domain": "garvpahwa.dev",
+    "tagline": "defensive security, robotics, C & full-stack engineering.",
+    "github": "garvpahwa007",
+    "terminalUser": "garv",
+    "terminalHost": "dit",
+    "barTitle": "GARV PAHWA",
+    "storagePrefix": "garv"
+  },
+  "about": {
+    "bio": "Computer Science student at DIT University (Dehradun) and hands-on builder connecting software with security and the physical world.",
+    "extra": "Building closed-loop defensive security systems, privacy-first web & mobile apps, C & Python tooling, and CAD prototypes for robotics and autonomous flight."
+  },
+  "links": [
+    { "label": "Email", "url": "mailto:garv.pahwa007@gmail.com" },
+    { "label": "GitHub", "url": "https://github.com/garvpahwa007" },
+    { "label": "BloomApp", "url": "https://bloom-period-companion.vercel.app" },
+    { "label": "PhishGuard", "url": "https://backend-404-cnf.vercel.app" }
+  ],
+  "projects": [
+    {
+      "slug": "aegis",
+      "label": "aegis",
+      "name": "Aegis",
+      "tag": "Defensive Security · Python & Docker",
+      "url": null,
+      "githubUrl": null,
+      "language": "Python",
+      "created": "2026-10-28",
+      "pushed": "2026-11-29",
+      "commits": 38,
+      "files": 64,
+      "desc": "Closed-loop defensive security platform (Detect → Triage → Fix → Prove) with deterministic patch verification in isolated Docker labs.",
+      "long": "Aegis pairs Wazuh telemetry and custom source-scoped Semgrep taint rules with an OWASP LLM01 data-spotlit SOC triage loop, AI patch synthesis, an independent analyst critic that catches over-escaping regressions, and a held-out exploit-replay oracle.\n\nEvaluated end-to-end on reflected and two-step stored XSS labs (34/34 held-out probes neutralized with zero functional regressions) alongside an audit-logged prompt-injection benchmark comparing naked prompts against data-spotlighting.",
+      "stack": ["Python", "Docker", "Next.js", "SQLite", "Linux"],
+      "shots": [
+        { "file": "shots/aegis-loop.svg", "label": "closed-loop-verifier.svg" },
+        { "file": "shots/aegis-injection.svg", "label": "owasp-llm01-lab.svg" }
+      ],
+      "links": []
+    },
+    {
+      "slug": "phishguard",
+      "label": "phishguard",
+      "name": "PhishGuard",
+      "tag": "Threat Detection · Python & Flask",
+      "githubRepo": "garvpahwa007/acm1",
+      "url": "https://backend-404-cnf.vercel.app",
+      "desc": "Explainable phishing and payment-fraud engine for suspicious URLs, raw .eml emails, BEC invoice tampering, and UPI/KYC lures.",
+      "long": "PhishGuard combines progressive URL inspection (lexical, domain age, DNS, TLS, and guarded previews), email header forensics (SPF, DKIM, DMARC, Reply-To mismatch, macro attachments), and stored vendor bank-detail baselines.\n\nIncludes dedicated rules for India-specific UPI collect scams, KYC-expiry pressure, and digital-arrest threats, emitting tamper-evident JSON verdict receipts with explicit confidence bounds (54 automated tests passing).",
+      "stack": ["Python", "Flask", "JavaScript", "SQLite", "Docker"],
+      "shots": [
+        { "file": "shots/phishguard-link.png", "label": "url-verdict-receipt.png" },
+        { "file": "shots/phishguard-dashboard.png", "label": "bec-invoice-forensics.png" }
+      ],
+      "links": []
+    },
+    {
+      "slug": "bloom",
+      "label": "bloom",
+      "name": "Bloom",
+      "tag": "Privacy-First PWA · React & Express",
+      "githubRepo": "garvpahwa007/bloom-menstrual-companion",
+      "url": "https://bloom-period-companion.vercel.app",
+      "desc": "Free, privacy-first trilingual (English / हिंदी / தமிழ்) menstrual-health companion built for irregular-cycle clarity and shared-phone safety.",
+      "long": "Designed so essential tracking, cautious cycle-window estimates, doctor-visit summaries, and an offline Ask Q&A assistant work locally without an account — keeping chat questions strictly in RAM and out of storage.\n\nIncludes PIN protection, offline-shell PWA caching that never caches diary entries, passphrase-encrypted JSON backups, an optional alias-only Express + MongoDB encrypted snapshot API, and 197/197 passing automated tests.",
+      "stack": ["React", "Vite", "Tailwind CSS", "Express", "MongoDB", "Flutter"],
+      "shots": [
+        { "file": "shots/bloom-companion.svg", "label": "bloom-architecture.svg" }
+      ],
+      "links": []
+    },
+    {
+      "slug": "progress-meter",
+      "label": "progress-meter",
+      "name": "Progress Meter",
+      "tag": "SIH 2026 · Flutter, Node.js & C",
+      "githubRepo": "Ranjit-Dit/Progress-Meter",
+      "url": "https://github.com/Ranjit-Dit/Progress-Meter",
+      "desc": "Collaborative Smart India Hackathon (SIH) 2026 academic & career benchmark tracker with a native C ABI readiness engine.",
+      "long": "Tracks student academic goals, researched benchmark roadmaps, daily routines, and AI Testing Lab assessments across desktop and mobile.\n\nCombines a Flutter/Dart client, an optional Node.js AI gateway and NestJS backend, session-only personal AI key isolation, and a standalone C library computing deterministic milestone readiness (233 Flutter + 53 gateway tests passing).",
+      "stack": ["Flutter", "Dart", "C", "Node.js", "NestJS", "TypeScript"],
+      "shots": [
+        { "file": "shots/progress-meter.svg", "label": "sih2026-readiness.svg" }
+      ],
+      "links": []
+    },
+    {
+      "slug": "mecanum-cad",
+      "label": "mecanum-cad",
+      "name": "Mecanum Wheel CAD",
+      "tag": "Robotics & CAD · Fusion 360",
+      "githubRepo": "garvpahwa007/AutoCAD",
+      "url": "https://github.com/garvpahwa007/AutoCAD",
+      "language": "CAD / STEP",
+      "desc": "Omnidirectional 45°-roller Mecanum wheel assembly modeled in Autodesk Fusion 360 for holonomic 4-DOF robot motion.",
+      "long": "Custom-modeled STEP assembly (meccanum_wheel_final.stp) enabling mobile robots to translate forward, strafe laterally, move diagonally, and rotate in place without steering geometry.\n\nPaired with engineering references on FPV quadcopter builds, fluid mechanics, and flight stability.",
+      "stack": ["Fusion 360", "AutoCAD"],
+      "shots": [
+        { "file": "shots/mecanum-cad.svg", "label": "meccanum-wheel-blueprint.svg" }
+      ],
+      "links": []
+    },
+    {
+      "slug": "selected-c",
+      "label": "selected-c",
+      "name": "Selected C Programs",
+      "tag": "Systems · C",
+      "more": true,
+      "githubRepo": "garvpahwa007/Selected-programs",
+      "url": "https://github.com/garvpahwa007/Selected-programs",
+      "desc": "Curated terminal C programs including a stateful banking ledger simulation, CLI games, and tiered discount arithmetic.",
+      "long": "Hand-picked C programs compiled cleanly under clang/gcc: BankingSystem.c (deposits, withdrawals, balance guards), NumberGuessingGame.c, RockPapaerScissors.c, and shoppingcartDiscount.c.",
+      "stack": ["C", "Linux"],
+      "shots": [
+        { "file": "shots/c-terminal.svg", "label": "banking-cli.svg" }
+      ],
+      "links": []
+    },
+    {
+      "slug": "c-programs",
+      "label": "c-programs",
+      "name": "C Systems & Snake",
+      "tag": "CLI & CI · C & CMake",
+      "more": true,
+      "githubRepo": "garvpahwa007/C-Programs",
+      "url": "https://github.com/garvpahwa007/C-Programs",
+      "desc": "Terminal Snake game in C with Makefile and CMake GitHub Actions CI, plus core C systems exercises.",
+      "long": "Includes a zero-dependency terminal Snake game (SnakeGame/snake.c) with Makefile builds and automated CMake CI checks alongside foundational C algorithms.",
+      "stack": ["C", "CMake", "GitHub Actions"],
+      "shots": [
+        { "file": "shots/c-snake.svg", "label": "snake-game-ci.svg" }
+      ],
+      "links": []
+    },
+    {
+      "slug": "github-city",
+      "label": "github-city",
+      "name": "GitHub 3D City",
+      "tag": "Automation · Python & Actions",
+      "more": true,
+      "githubRepo": "garvpahwa007/garvpahwa007",
+      "url": "https://github.com/garvpahwa007/garvpahwa007",
+      "language": "Python",
+      "desc": "Automated Python SVG generator rendering 26 weeks of live GitHub contributions as an isometric 3D skyline.",
+      "long": "Runs daily via GitHub Actions (.github/scripts/generate_profile.py) to query rolling contribution and language metrics and synthesize custom vector cityscapes and project cards.",
+      "stack": ["Python", "GitHub Actions"],
+      "shots": [
+        { "file": "shots/contribution-city.svg", "label": "contribution-city.svg" }
+      ],
+      "links": []
+    }
+  ],
+  "work": [
+    {
+      "when": "08/2026 – present",
+      "title": "B.Tech in Computer Science & Engineering",
+      "org": "DIT Univ",
+      "where": "Dehradun, India",
+      "desc": "Coursework and hands-on lab work across C & Python programming, systems engineering, robotics, CAD, and autonomous flight mechanics.",
+      "url": "https://github.com/garvpahwa007"
+    },
+    {
+      "when": "09/2026 – present",
+      "title": "Defensive Security & Privacy Builder",
+      "org": "Independent",
+      "where": "Dehradun · Open Source",
+      "desc": "Built Aegis (closed-loop Docker vulnerability triage & 34/34 held-out patch verifier), PhishGuard (explainable URL/BEC fraud engine), and Bloom (privacy-first trilingual health PWA).",
+      "url": "https://github.com/garvpahwa007"
+    },
+    {
+      "when": "09/2026 – 11/2026",
+      "title": "Team Developer — Smart India Hackathon",
+      "org": "SIH 2026",
+      "where": "Dehradun, India",
+      "desc": "Co-engineered Progress Meter across Flutter, Node.js/NestJS, and a deterministic C FFI readiness engine with 286+ automated tests.",
+      "url": "https://github.com/Ranjit-Dit/Progress-Meter"
+    }
+  ],
+  "talks": [],
+  "aiTools": [
+    { "name": "Claude", "repos": 3 },
+    { "name": "OpenAI", "repos": 2 }
+  ],
+  "siteStack": [
+    { "name": "Vanilla JS", "via": "ES modules, zero runtime dependencies" },
+    { "name": "Canvas 2D", "via": "live code wall + GP contribution blueprint" },
+    { "name": "CSS", "via": "8 custom color schemes + live variables" },
+    { "name": "Node.js", "via": "static GitHub GraphQL & data baker" },
+    { "name": "Vercel", "via": "static edge hosting" }
+  ],
+  "wallExtraFiles": [
+    {
+      "repo": "aegis",
+      "path": "verifier/heldout_oracle.py",
+      "sha": "f33c1c1",
+      "lang": "python",
+      "firstLine": 1,
+      "url": "https://github.com/garvpahwa007",
+      "lines": [
+        "from dataclasses import dataclass",
+        "from markupsafe import escape",
+        "",
+        "@dataclass(frozen=True)",
+        "class VerifierReceipt:",
+        "    cwe: str",
+        "    passed_probes: int",
+        "    total_probes: int",
+        "    sast_clean: bool",
+        "    regressions: int",
+        "",
+        "def render_comment_safe(raw_comment: str) -> str:",
+        "    # Analyst-verified root-cause fix: normalize to plain str(escape(c))",
+        "    # so downstream templates cannot suffer Markup poisoning.",
+        "    return str(escape(raw_comment))",
+        "",
+        "def run_heldout_oracle(probes: list[dict], target_fn, sast_findings: int) -> VerifierReceipt:",
+        "    blocked = 0",
+        "    for probe in probes:",
+        "        rendered = target_fn(probe[\"payload\"])",
+        "        if \"<script\" not in rendered and \"onerror=\" not in rendered:",
+        "            blocked += 1",
+        "    return VerifierReceipt(",
+        "        cwe=\"CWE-79\",",
+        "        passed_probes=blocked,",
+        "        total_probes=len(probes),",
+        "        sast_clean=(sast_findings == 0),",
+        "        regressions=0,",
+        "    )"
+      ]
+    }
+  ],
+  "wallRepos": [
+    ["garvpahwa007/acm1", 3],
+    ["garvpahwa007/bloom-menstrual-companion", 2],
+    ["garvpahwa007/Selected-programs", 2],
+    ["garvpahwa007/C-Programs", 1],
+    ["Ranjit-Dit/Progress-Meter", 2]
+  ]
+}

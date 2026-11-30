@@ -1,0 +1,111 @@
+{
+ "from": "2026-01-01",
+ "to": "2026-11-30",
+ "fetchedAt": "2026-11-30T11:43:18.689Z",
+ "scope": "GitHub-attributed public commit contributions per repository and month",
+ "months": [
+  {
+   "month": "2026-01",
+   "top": []
+  },
+  {
+   "month": "2026-02",
+   "top": []
+  },
+  {
+   "month": "2026-03",
+   "top": []
+  },
+  {
+   "month": "2026-04",
+   "top": []
+  },
+  {
+   "month": "2026-05",
+   "top": []
+  },
+  {
+   "month": "2026-06",
+   "top": []
+  },
+  {
+   "month": "2026-07",
+   "top": []
+  },
+  {
+   "month": "2026-08",
+   "top": [
+    {
+     "repo": "C-Programs",
+     "owner": "garvpahwa007",
+     "commits": 6
+    },
+    {
+     "repo": "AutoCAD",
+     "owner": "garvpahwa007",
+     "commits": 2
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "top": [
+    {
+     "repo": "C-Programs",
+     "owner": "garvpahwa007",
+     "commits": 14
+    },
+    {
+     "repo": "garvpahwa007",
+     "owner": "garvpahwa007",
+     "commits": 4
+    },
+    {
+     "repo": "Progress-Meter",
+     "owner": "Ranjit-Dit",
+     "commits": 2
+    }
+   ]
+  },
+  {
+   "month": "2026-10",
+   "top": [
+    {
+     "repo": "Selected-programs",
+     "owner": "garvpahwa007",
+     "commits": 13
+    },
+    {
+     "repo": "bloom-menstrual-companion",
+     "owner": "garvpahwa007",
+     "commits": 11
+    },
+    {
+     "repo": "garvpahwa007",
+     "owner": "garvpahwa007",
+     "commits": 4
+    },
+    {
+     "repo": "acm1",
+     "owner": "garvpahwa007",
+     "commits": 3
+    },
+    {
+     "repo": "C-Programs",
+     "owner": "garvpahwa007",
+     "commits": 3
+    }
+   ]
+  },
+  {
+   "month": "2026-11",
+   "top": [
+    {
+     "repo": "Portfolio-",
+     "owner": "garvpahwa007",
+     "commits": 1
+    }
+   ]
+  }
+ ]
+}

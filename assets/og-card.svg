@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0b0b0a"/>
+  <rect x="48" y="48" width="1104" height="534" rx="18" fill="#11110f" stroke="#2a2925" stroke-width="2"/>
+  <g transform="translate(96, 110)">
+    <rect width="64" height="64" rx="14" fill="#191815" stroke="#3a3832"/>
+    <text x="16" y="44" fill="#e7c58a" font-family="ui-monospace, monospace" font-size="30" font-weight="700">&gt;_</text>
+  </g>
+  <text x="96" y="246" fill="#ebe6db" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="700">Garv Pahwa</text>
+  <text x="96" y="308" fill="#e7c58a" font-family="ui-monospace, monospace" font-size="26">// defensive security, robotics, C &amp; full-stack engineering</text>
+  <text x="96" y="378" fill="#9e9a90" font-family="system-ui, sans-serif" font-size="24">Computer Science @ DIT University · Dehradun, India</text>
+  <text x="96" y="498" fill="#7fd1a0" font-family="ui-monospace, monospace" font-size="22">Aegis · PhishGuard · Bloom · Progress Meter · Mecanum CAD</text>
+  <text x="1104" y="498" fill="#7a766a" font-family="ui-monospace, monospace" font-size="22" text-anchor="end">github.com/garvpahwa007</text>
+</svg>
