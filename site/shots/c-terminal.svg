@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <rect width="960" height="600" fill="#0a0b0a"/>
+  <rect x="32" y="28" width="896" height="544" rx="12" fill="#101210" stroke="#28302a" stroke-width="1.5"/>
+  <circle cx="58" cy="54" r="5" fill="#ff5f56"/><circle cx="76" cy="54" r="5" fill="#ffbd2e"/><circle cx="94" cy="54" r="5" fill="#27c93f"/>
+  <text x="118" y="58" fill="#8c968e" font-family="ui-monospace, monospace" font-size="13">garv@dit ~/Selected-programs/C (main)</text>
+  <line x1="32" y1="78" x2="928" y2="78" stroke="#222924"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+    <text x="60" y="114" fill="#7fd1a0">$ clang -Wall -Wextra BankingSystem.c -o bank &amp;&amp; ./bank</text>
+    <text x="60" y="148" fill="#e7c58a">╭────────────────────────────────────────────────────╮</text>
+    <text x="60" y="170" fill="#e7c58a">│  TERMINAL BANKING SIMULATION · C STANDARD LIBRARY  │</text>
+    <text x="60" y="192" fill="#e7c58a">╰────────────────────────────────────────────────────╯</text>
+    <text x="60" y="224" fill="#ebe6db">[1] Check Balance    [2] Deposit Funds</text>
+    <text x="60" y="248" fill="#ebe6db">[3] Withdraw Funds   [4] Exit Session</text>
+    <text x="60" y="280" fill="#8fd0ee">Select option: 2  →  Amount: ₹2500.00</text>
+    <text x="60" y="306" fill="#3ddc84">✓ Updated ledger balance: ₹12,500.00 (bounds &amp; overdraft checked)</text>
+
+    <line x1="60" y1="338" x2="900" y2="338" stroke="#222924"/>
+    <text x="60" y="372" fill="#7fd1a0">$ ls -1 C/</text>
+    <text x="60" y="404" fill="#e6c37a">BankingSystem.c          </text><text x="310" y="404" fill="#8c968e">Stateful balance, deposit &amp; withdrawal validation</text>
+    <text x="60" y="432" fill="#e6c37a">NumberGuessingGame.c     </text><text x="310" y="432" fill="#8c968e">Seeded PRNG loop with attempt telemetry</text>
+    <text x="60" y="460" fill="#e6c37a">RockPapaerScissors.c     </text><text x="310" y="460" fill="#8c968e">Interactive CLI state machine vs. CPU</text>
+    <text x="60" y="488" fill="#e6c37a">shoppingcartDiscount.c   </text><text x="310" y="488" fill="#8c968e">Tiered pricing &amp; discount arithmetic</text>
+  </g>
+</svg>

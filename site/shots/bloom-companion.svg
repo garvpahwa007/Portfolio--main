@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140d14"/>
+      <stop offset="100%" stop-color="#0b090e"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bbg)"/>
+  <rect x="28" y="24" width="904" height="552" rx="14" fill="#141018" stroke="#2f2336" stroke-width="1.5"/>
+  <text x="56" y="60" fill="#f4a2b8" font-family="ui-monospace, monospace" font-size="12">BLOOM · PRIVACY-FIRST TRILINGUAL MENSTRUAL HEALTH COMPANION</text>
+  <text x="56" y="92" fill="#f8eef2" font-family="system-ui, sans-serif" font-size="22" font-weight="600">Account-Free Local Tracking · English, हिंदी &amp; தமிழ் · 197/197 Tests Passing</text>
+  <line x1="56" y1="112" x2="904" y2="112" stroke="#2b2032"/>
+
+  <!-- Mobile Preview Card Left -->
+  <rect x="56" y="134" width="276" height="414" rx="22" fill="#1b1420" stroke="#3d2c47" stroke-width="1.5"/>
+  <text x="80" y="168" fill="#f4a2b8" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Bloom · आज / Today</text>
+  <rect x="242" y="152" width="68" height="22" rx="11" fill="#2c1f36"/>
+  <text x="254" y="167" fill="#e9c3d1" font-family="system-ui, sans-serif" font-size="11">EN · हिं</text>
+
+  <rect x="76" y="186" width="236" height="106" rx="14" fill="#251a2c" stroke="#473254"/>
+  <text x="92" y="212" fill="#c9b3c9" font-family="system-ui, sans-serif" font-size="11">ESTIMATED WINDOW (CAUTIOUS)</text>
+  <text x="92" y="240" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700">Cycle Day 18</text>
+  <text x="92" y="264" fill="#f4a2b8" font-family="system-ui, sans-serif" font-size="12">Next window: Nov 9 – Nov 15</text>
+  <text x="92" y="282" fill="#9e8aa3" font-family="system-ui, sans-serif" font-size="10">Irregular ranges shown honestly</text>
+
+  <rect x="76" y="306" width="236" height="104" rx="14" fill="#17111c" stroke="#31233a"/>
+  <text x="92" y="330" fill="#e7c58a" font-family="ui-monospace, monospace" font-size="11">LOG SYMPTOMS &amp; INTENSITY</text>
+  <rect x="92" y="344" width="66" height="24" rx="12" fill="#352238"/><text x="104" y="360" fill="#f4a2b8" font-family="system-ui" font-size="11">Cramps</text>
+  <rect x="166" y="344" width="66" height="24" rx="12" fill="#261d2e"/><text x="179" y="360" fill="#cbbad1" font-family="system-ui" font-size="11">Fatigue</text>
+  <rect x="92" y="376" width="132" height="22" rx="11" fill="#1f2e28"/><text x="104" y="391" fill="#7fd1a0" font-family="ui-monospace" font-size="10">✓ Stored on-device only</text>
+
+  <rect x="76" y="424" width="236" height="104" rx="14" fill="#17111c" stroke="#31233a"/>
+  <text x="92" y="448" fill="#8fd0ee" font-family="ui-monospace, monospace" font-size="11">OFFLINE ASK ASSISTANT</text>
+  <text x="92" y="470" fill="#e8dff0" font-family="system-ui, sans-serif" font-size="12">"When should irregular cycles</text>
+  <text x="92" y="488" fill="#e8dff0" font-family="system-ui, sans-serif" font-size="12">be checked by a doctor?"</text>
+  <text x="92" y="512" fill="#9e8aa3" font-family="ui-monospace, monospace" font-size="10">Screen-memory only · 0 external AI</text>
+
+  <!-- Architecture & Guarantees Right -->
+  <g font-family="ui-monospace, monospace">
+    <rect x="358" y="134" width="546" height="194" rx="14" fill="#100d14" stroke="#2d2236"/>
+    <text x="382" y="164" fill="#7fd1a0" font-size="12" font-weight="600">PRIVACY &amp; SAFETY ARCHITECTURE</text>
+    <text x="382" y="194" fill="#e8dff0" font-size="12">• Shared-phone safe: PIN lock + zero mandatory signup</text>
+    <text x="382" y="220" fill="#e8dff0" font-size="12">• Offline Ask Q&amp;A stays in RAM — excluded from backups</text>
+    <text x="382" y="246" fill="#e8dff0" font-size="12">• Browser-encrypted snapshots (AES passphrase) before upload</text>
+    <text x="382" y="272" fill="#e8dff0" font-size="12">• Alias-only Express + MongoDB sync; age never sent plaintext</text>
+    <text x="382" y="298" fill="#e8dff0" font-size="12">• Service worker precaches app shell, never diary records</text>
+
+    <rect x="358" y="348" width="546" height="200" rx="14" fill="#100d14" stroke="#2d2236"/>
+    <text x="382" y="378" fill="#e7c58a" font-size="12" font-weight="600">WORKSPACE &amp; VERIFICATION MATRIX</text>
+    <text x="382" y="410" fill="#8fd0ee" font-size="12">frontend/   </text><text x="480" y="410" fill="#cbbad1" font-size="12">React + Vite + Tailwind PWA (EN / HI / TA)</text>
+    <text x="382" y="436" fill="#8fd0ee" font-size="12">backend/    </text><text x="480" y="436" fill="#cbbad1" font-size="12">Express + MongoDB encrypted backup API + Postman</text>
+    <text x="382" y="462" fill="#8fd0ee" font-size="12">flutter/    </text><text x="480" y="462" fill="#cbbad1" font-size="12">Cross-platform mobile companion target</text>
+    <rect x="382" y="488" width="498" height="38" rx="8" fill="#162920" stroke="#28543d"/>
+    <text x="400" y="512" fill="#7fd1a0" font-size="12" font-weight="600">✓ 197 / 197 automated tests passed · Live on Vercel</text>
+  </g>
+</svg>
